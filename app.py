@@ -462,5 +462,5 @@ with tab4:
     st.divider()
     st.caption(
         "AI Disclosure: Generative AI (Gemini) was used to assist in structuring the three-layered audit framework, "
-        "drafting Python/Streamlit code templates, and refining wording; all experiments, data checks, and final audit decisions were executed and verified by the author."
+        "drafting Python/Streamlit code templates, and refining wording; all experiments, data checks, and final audit decisions were executed and verified by the author (Fajar Saputra - 022026008)."
     )
