@@ -1,0 +1,5 @@
+scenario,dropout_prob,risk_flag
+Normal_Median,0.0487,0
+Zero_Approved_Units,0.9885,1
+5_Missing_Fields_NaN,0.0418,0
+Extreme_Age_OOD,0.1143,0

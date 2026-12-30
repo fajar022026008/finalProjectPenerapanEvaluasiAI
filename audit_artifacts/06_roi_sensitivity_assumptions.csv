@@ -1,0 +1,4 @@
+scenario_rescue_rate,n_flagged_for_review,est_saved_students,total_program_cost_IDR,est_preserved_tuition_IDR,net_benefit_IDR,ROI_percent
+5%,393,18.3,61350000,549590850,488240850,795.8%
+10%,393,36.6,61350000,1099181700,1037831700,1691.7%
+20%,393,73.3,61350000,2198363400,2137013400,3483.3%

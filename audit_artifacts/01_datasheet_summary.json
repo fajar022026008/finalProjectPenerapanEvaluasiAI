@@ -1,0 +1,17 @@
+{
+  "dataset_name": "Predict Students' Dropout and Academic Success (UCI ID 697)",
+  "source_url": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+  "total_rows": 4424,
+  "labeled_rows_dropout_vs_graduate": 3630,
+  "live_enrolled_rows": 794,
+  "dropout_rate_in_labeled": 0.3915,
+  "n_features": 36,
+  "missing_values_total": 0,
+  "constant_columns": [],
+  "sensitive_attributes_audited": [
+    "Gender",
+    "Scholarship holder",
+    "Debtor",
+    "Age at enrollment"
+  ]
+}

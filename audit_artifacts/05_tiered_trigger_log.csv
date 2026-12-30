@@ -1,0 +1,11 @@
+batch,phase,sim_date,drift_share,accuracy,recall_dropout,drift_flag,quality_flag,tier
+1,A_Stable,2024-02-01,0.0833,0.928,0.873,False,False,T0 Observe
+2,A_Stable,2024-05-01,0.0278,0.924,0.8593,False,False,T0 Observe
+3,A_Stable,2024-08-01,0.0556,0.938,0.8925,False,False,T0 Observe
+4,B_ConceptDrift,2024-11-01,0.0,0.676,0.5343,False,True,T1 Watch
+5,B_ConceptDrift,2025-02-01,0.0,0.652,0.5061,False,True,T2 Review
+6,B_ConceptDrift,2025-05-01,0.0,0.678,0.5446,False,True,T2 Review
+7,C_BenignDrift,2025-08-01,0.2222,0.914,0.8737,True,False,T1 Watch
+8,C_BenignDrift,2025-11-01,0.2222,0.92,0.8947,True,False,T1 Watch
+9,C_BenignDrift,2026-02-01,0.2222,0.918,0.8866,True,False,T1 Watch
+10,C_BenignDrift,2026-05-01,0.2222,0.908,0.8744,True,False,T1 Watch

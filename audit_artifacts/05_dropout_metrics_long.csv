@@ -1,0 +1,521 @@
+batch,phase,period,metric,params,key,value
+1,A_Stable,2024-02-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",count,3.0
+1,A_Stable,2024-02-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",share,0.08333333333333333
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Marital Status,method=K-S p_value,threshold=0.05)",value,1.0
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Application mode,method=K-S p_value,threshold=0.05)",value,0.5599143092566916
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Application order,method=K-S p_value,threshold=0.05)",value,0.9738251731342282
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Course,method=K-S p_value,threshold=0.05)",value,0.6594056863081089
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Daytime/evening attendance,method=Z-test p_value,threshold=0.05)",value,0.6508016525292
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Previous qualification,method=K-S p_value,threshold=0.05)",value,0.9999364584613466
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Previous qualification (grade),method=K-S p_value,threshold=0.05)",value,0.9994549374989014
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Nacionality,method=K-S p_value,threshold=0.05)",value,0.9986366206878515
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Mother's qualification,method=K-S p_value,threshold=0.05)",value,0.9502039383603775
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Father's qualification,method=K-S p_value,threshold=0.05)",value,0.999960705275225
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Mother's occupation,method=K-S p_value,threshold=0.05)",value,0.9999981996776734
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Father's occupation,method=K-S p_value,threshold=0.05)",value,0.47150739598589125
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Admission grade,method=K-S p_value,threshold=0.05)",value,0.8651715138578825
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Displaced,method=Z-test p_value,threshold=0.05)",value,0.5839840477317242
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Educational special needs,method=Z-test p_value,threshold=0.05)",value,0.4347709555114232
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Debtor,method=Z-test p_value,threshold=0.05)",value,0.7928899307502337
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Tuition fees up to date,method=Z-test p_value,threshold=0.05)",value,0.0811096494003627
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Gender,method=Z-test p_value,threshold=0.05)",value,0.9460220347375554
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Scholarship holder,method=Z-test p_value,threshold=0.05)",value,0.8096130623424245
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Age at enrollment,method=K-S p_value,threshold=0.05)",value,0.6381495505947835
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=International,method=Z-test p_value,threshold=0.05)",value,0.018604840833882808
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (credited),method=K-S p_value,threshold=0.05)",value,0.999999714280252
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.9649156979771727
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.9523007370708861
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (approved),method=K-S p_value,threshold=0.05)",value,0.9800058033569399
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (grade),method=K-S p_value,threshold=0.05)",value,0.3413406112094606
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (without evaluations),method=K-S p_value,threshold=0.05)",value,1.0
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (credited),method=K-S p_value,threshold=0.05)",value,1.0
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.6584743140931139
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.030670221240061944
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (approved),method=K-S p_value,threshold=0.05)",value,0.999128523970608
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (grade),method=K-S p_value,threshold=0.05)",value,0.3462749871733386
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (without evaluations),method=K-S p_value,threshold=0.05)",value,0.999634112479201
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Unemployment rate,method=K-S p_value,threshold=0.05)",value,0.39709012773249075
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=Inflation rate,method=K-S p_value,threshold=0.05)",value,0.7053012205213003
+1,A_Stable,2024-02-01,ValueDrift,"ValueDrift(column=GDP,method=K-S p_value,threshold=0.05)",value,0.037948249909817204
+1,A_Stable,2024-02-01,Accuracy,Accuracy(classification_name=default),value,0.928
+1,A_Stable,2024-02-01,Precision,"Precision(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.9322033898305084
+1,A_Stable,2024-02-01,Recall,"Recall(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.873015873015873
+1,A_Stable,2024-02-01,F1Score,"F1Score(classification_name=default,conf_matrix=True)",value,0.9016393442622951
+1,A_Stable,2024-02-01,TPR,"TPR(classification_name=default,pr_table=False)",value,0.873015873015873
+1,A_Stable,2024-02-01,TNR,"TNR(classification_name=default,pr_table=False)",value,0.9614147909967846
+1,A_Stable,2024-02-01,FPR,"FPR(classification_name=default,pr_table=False)",value,0.03858520900321544
+1,A_Stable,2024-02-01,FNR,"FNR(classification_name=default,pr_table=False)",value,0.12698412698412698
+1,A_Stable,2024-02-01,F1ByLabel,F1ByLabel(classification_name=default),0,0.943217665615142
+1,A_Stable,2024-02-01,F1ByLabel,F1ByLabel(classification_name=default),1,0.9016393442622951
+1,A_Stable,2024-02-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),0,0.9256965944272446
+1,A_Stable,2024-02-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),1,0.9322033898305084
+1,A_Stable,2024-02-01,RecallByLabel,RecallByLabel(classification_name=default),0,0.9614147909967846
+1,A_Stable,2024-02-01,RecallByLabel,RecallByLabel(classification_name=default),1,0.873015873015873
+2,A_Stable,2024-05-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",count,1.0
+2,A_Stable,2024-05-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",share,0.027777777777777776
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Marital Status,method=K-S p_value,threshold=0.05)",value,1.0
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Application mode,method=K-S p_value,threshold=0.05)",value,0.6752138025792297
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Application order,method=K-S p_value,threshold=0.05)",value,0.4478056586643229
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Course,method=K-S p_value,threshold=0.05)",value,0.38857844664151675
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Daytime/evening attendance,method=Z-test p_value,threshold=0.05)",value,0.8181585015805797
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Previous qualification,method=K-S p_value,threshold=0.05)",value,0.9977902919378633
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Previous qualification (grade),method=K-S p_value,threshold=0.05)",value,0.7742181127997054
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Nacionality,method=K-S p_value,threshold=0.05)",value,0.9999738613038666
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Mother's qualification,method=K-S p_value,threshold=0.05)",value,0.9106076204287985
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Father's qualification,method=K-S p_value,threshold=0.05)",value,0.9999403675022526
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Mother's occupation,method=K-S p_value,threshold=0.05)",value,0.9998437360662419
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Father's occupation,method=K-S p_value,threshold=0.05)",value,0.21789796019651744
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Admission grade,method=K-S p_value,threshold=0.05)",value,0.9999949870611367
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Displaced,method=Z-test p_value,threshold=0.05)",value,0.1294973700222377
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Educational special needs,method=Z-test p_value,threshold=0.05)",value,0.26297655759876326
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Debtor,method=Z-test p_value,threshold=0.05)",value,0.5949225739799615
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Tuition fees up to date,method=Z-test p_value,threshold=0.05)",value,0.22510687772239368
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Gender,method=Z-test p_value,threshold=0.05)",value,0.9460220347375554
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Scholarship holder,method=Z-test p_value,threshold=0.05)",value,0.6899448774521679
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Age at enrollment,method=K-S p_value,threshold=0.05)",value,0.9993563159213126
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=International,method=Z-test p_value,threshold=0.05)",value,0.04790517866974309
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (credited),method=K-S p_value,threshold=0.05)",value,0.9999180824026082
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.7675968732708504
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.8843313135284437
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (approved),method=K-S p_value,threshold=0.05)",value,0.9999974642705649
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (grade),method=K-S p_value,threshold=0.05)",value,0.8913304481389893
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (without evaluations),method=K-S p_value,threshold=0.05)",value,1.0
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (credited),method=K-S p_value,threshold=0.05)",value,0.9911180031432273
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.9597348393266123
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.31173592858213567
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (approved),method=K-S p_value,threshold=0.05)",value,0.9999999303601547
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (grade),method=K-S p_value,threshold=0.05)",value,0.790281215640849
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (without evaluations),method=K-S p_value,threshold=0.05)",value,0.9999978691121971
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Unemployment rate,method=K-S p_value,threshold=0.05)",value,0.23476426863920438
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=Inflation rate,method=K-S p_value,threshold=0.05)",value,0.7119662883957724
+2,A_Stable,2024-05-01,ValueDrift,"ValueDrift(column=GDP,method=K-S p_value,threshold=0.05)",value,0.20802450488359034
+2,A_Stable,2024-05-01,Accuracy,Accuracy(classification_name=default),value,0.924
+2,A_Stable,2024-05-01,Precision,"Precision(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.9447513812154696
+2,A_Stable,2024-05-01,Recall,"Recall(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.8592964824120602
+2,A_Stable,2024-05-01,F1Score,"F1Score(classification_name=default,conf_matrix=True)",value,0.9
+2,A_Stable,2024-05-01,TPR,"TPR(classification_name=default,pr_table=False)",value,0.8592964824120602
+2,A_Stable,2024-05-01,TNR,"TNR(classification_name=default,pr_table=False)",value,0.9667774086378738
+2,A_Stable,2024-05-01,FPR,"FPR(classification_name=default,pr_table=False)",value,0.03322259136212625
+2,A_Stable,2024-05-01,FNR,"FNR(classification_name=default,pr_table=False)",value,0.1407035175879397
+2,A_Stable,2024-05-01,F1ByLabel,F1ByLabel(classification_name=default),0,0.9387096774193548
+2,A_Stable,2024-05-01,F1ByLabel,F1ByLabel(classification_name=default),1,0.9
+2,A_Stable,2024-05-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),0,0.9122257053291536
+2,A_Stable,2024-05-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),1,0.9447513812154696
+2,A_Stable,2024-05-01,RecallByLabel,RecallByLabel(classification_name=default),0,0.9667774086378738
+2,A_Stable,2024-05-01,RecallByLabel,RecallByLabel(classification_name=default),1,0.8592964824120602
+3,A_Stable,2024-08-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",count,2.0
+3,A_Stable,2024-08-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",share,0.05555555555555555
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Marital Status,method=K-S p_value,threshold=0.05)",value,0.9999998416813372
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Application mode,method=K-S p_value,threshold=0.05)",value,0.9895804752553312
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Application order,method=K-S p_value,threshold=0.05)",value,0.6711136621742557
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Course,method=K-S p_value,threshold=0.05)",value,0.48969084181784533
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Daytime/evening attendance,method=Z-test p_value,threshold=0.05)",value,0.2698878501806661
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Previous qualification,method=K-S p_value,threshold=0.05)",value,0.9977902919378633
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Previous qualification (grade),method=K-S p_value,threshold=0.05)",value,0.9052904642394731
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Nacionality,method=K-S p_value,threshold=0.05)",value,0.9999999905058244
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Mother's qualification,method=K-S p_value,threshold=0.05)",value,0.9985944961006972
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Father's qualification,method=K-S p_value,threshold=0.05)",value,0.9999999773614836
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Mother's occupation,method=K-S p_value,threshold=0.05)",value,0.9983309244952369
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Father's occupation,method=K-S p_value,threshold=0.05)",value,0.8082785290484514
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Admission grade,method=K-S p_value,threshold=0.05)",value,0.7090990940952204
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Displaced,method=Z-test p_value,threshold=0.05)",value,0.44991259601349864
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Educational special needs,method=Z-test p_value,threshold=0.05)",value,0.6428296141725405
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Debtor,method=Z-test p_value,threshold=0.05)",value,0.452264603549835
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Tuition fees up to date,method=Z-test p_value,threshold=0.05)",value,0.4864667775337934
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Gender,method=Z-test p_value,threshold=0.05)",value,0.7197751407296269
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Scholarship holder,method=Z-test p_value,threshold=0.05)",value,0.6328776751011049
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Age at enrollment,method=K-S p_value,threshold=0.05)",value,0.8998191894819907
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=International,method=Z-test p_value,threshold=0.05)",value,0.11423002072045763
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (credited),method=K-S p_value,threshold=0.05)",value,0.9998666334431704
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.9714393231906903
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.6347775335410227
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (approved),method=K-S p_value,threshold=0.05)",value,0.9697961480453746
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (grade),method=K-S p_value,threshold=0.05)",value,0.7309105271775126
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (without evaluations),method=K-S p_value,threshold=0.05)",value,0.9998793675827026
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (credited),method=K-S p_value,threshold=0.05)",value,0.9996398913905149
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.9457834784793505
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.02171115903968105
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (approved),method=K-S p_value,threshold=0.05)",value,0.9999560553246837
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (grade),method=K-S p_value,threshold=0.05)",value,0.5485861553956051
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (without evaluations),method=K-S p_value,threshold=0.05)",value,0.999957179150377
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Unemployment rate,method=K-S p_value,threshold=0.05)",value,0.10865630353475117
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=Inflation rate,method=K-S p_value,threshold=0.05)",value,0.384323733870613
+3,A_Stable,2024-08-01,ValueDrift,"ValueDrift(column=GDP,method=K-S p_value,threshold=0.05)",value,0.025497726491436695
+3,A_Stable,2024-08-01,Accuracy,Accuracy(classification_name=default),value,0.938
+3,A_Stable,2024-08-01,Precision,"Precision(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.9378531073446328
+3,A_Stable,2024-08-01,Recall,"Recall(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.8924731182795699
+3,A_Stable,2024-08-01,F1Score,"F1Score(classification_name=default,conf_matrix=True)",value,0.9146005509641874
+3,A_Stable,2024-08-01,TPR,"TPR(classification_name=default,pr_table=False)",value,0.8924731182795699
+3,A_Stable,2024-08-01,TNR,"TNR(classification_name=default,pr_table=False)",value,0.964968152866242
+3,A_Stable,2024-08-01,FPR,"FPR(classification_name=default,pr_table=False)",value,0.03503184713375796
+3,A_Stable,2024-08-01,FNR,"FNR(classification_name=default,pr_table=False)",value,0.10752688172043011
+3,A_Stable,2024-08-01,F1ByLabel,F1ByLabel(classification_name=default),0,0.9513343799058085
+3,A_Stable,2024-08-01,F1ByLabel,F1ByLabel(classification_name=default),1,0.9146005509641874
+3,A_Stable,2024-08-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),0,0.9380804953560371
+3,A_Stable,2024-08-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),1,0.9378531073446328
+3,A_Stable,2024-08-01,RecallByLabel,RecallByLabel(classification_name=default),0,0.964968152866242
+3,A_Stable,2024-08-01,RecallByLabel,RecallByLabel(classification_name=default),1,0.8924731182795699
+4,B_ConceptDrift,2024-11-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",count,0.0
+4,B_ConceptDrift,2024-11-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",share,0.0
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Marital Status,method=K-S p_value,threshold=0.05)",value,0.9999999999999392
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Application mode,method=K-S p_value,threshold=0.05)",value,0.4514381400415346
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Application order,method=K-S p_value,threshold=0.05)",value,0.9954618980163085
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Course,method=K-S p_value,threshold=0.05)",value,0.9999614161637702
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Daytime/evening attendance,method=Z-test p_value,threshold=0.05)",value,0.9967502087482201
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Previous qualification,method=K-S p_value,threshold=0.05)",value,0.999996267686098
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Previous qualification (grade),method=K-S p_value,threshold=0.05)",value,0.9472492078963848
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Nacionality,method=K-S p_value,threshold=0.05)",value,0.9999989460393555
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Mother's qualification,method=K-S p_value,threshold=0.05)",value,0.9829269248544877
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Father's qualification,method=K-S p_value,threshold=0.05)",value,0.9999981140874487
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Mother's occupation,method=K-S p_value,threshold=0.05)",value,0.9451551174084851
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Father's occupation,method=K-S p_value,threshold=0.05)",value,0.7542924286756167
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Admission grade,method=K-S p_value,threshold=0.05)",value,0.9899086857746767
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Displaced,method=Z-test p_value,threshold=0.05)",value,0.734373173667989
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Educational special needs,method=Z-test p_value,threshold=0.05)",value,0.4347709555114232
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Debtor,method=Z-test p_value,threshold=0.05)",value,0.8445071583126309
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Tuition fees up to date,method=Z-test p_value,threshold=0.05)",value,0.847814397176192
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Gender,method=Z-test p_value,threshold=0.05)",value,0.7734718519667232
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Scholarship holder,method=Z-test p_value,threshold=0.05)",value,0.9385083238942151
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Age at enrollment,method=K-S p_value,threshold=0.05)",value,0.9962429013246578
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=International,method=Z-test p_value,threshold=0.05)",value,0.07474662398127574
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (credited),method=K-S p_value,threshold=0.05)",value,0.9999999997166781
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.5956299048491701
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.9767720386152523
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (approved),method=K-S p_value,threshold=0.05)",value,0.9999921890530395
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (grade),method=K-S p_value,threshold=0.05)",value,0.8571660731720697
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (without evaluations),method=K-S p_value,threshold=0.05)",value,0.9999999919277082
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (credited),method=K-S p_value,threshold=0.05)",value,1.0
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.8512485577821562
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.06550096908943336
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (approved),method=K-S p_value,threshold=0.05)",value,0.9940412487721979
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (grade),method=K-S p_value,threshold=0.05)",value,0.36910926262717725
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (without evaluations),method=K-S p_value,threshold=0.05)",value,0.9999999829482484
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Unemployment rate,method=K-S p_value,threshold=0.05)",value,0.4466419272436439
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=Inflation rate,method=K-S p_value,threshold=0.05)",value,0.7618137034055648
+4,B_ConceptDrift,2024-11-01,ValueDrift,"ValueDrift(column=GDP,method=K-S p_value,threshold=0.05)",value,0.1313246653203096
+4,B_ConceptDrift,2024-11-01,Accuracy,Accuracy(classification_name=default),value,0.676
+4,B_ConceptDrift,2024-11-01,Precision,"Precision(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.9675675675675676
+4,B_ConceptDrift,2024-11-01,Recall,"Recall(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.5343283582089552
+4,B_ConceptDrift,2024-11-01,F1Score,"F1Score(classification_name=default,conf_matrix=True)",value,0.6884615384615385
+4,B_ConceptDrift,2024-11-01,TPR,"TPR(classification_name=default,pr_table=False)",value,0.5343283582089552
+4,B_ConceptDrift,2024-11-01,TNR,"TNR(classification_name=default,pr_table=False)",value,0.9636363636363636
+4,B_ConceptDrift,2024-11-01,FPR,"FPR(classification_name=default,pr_table=False)",value,0.03636363636363636
+4,B_ConceptDrift,2024-11-01,FNR,"FNR(classification_name=default,pr_table=False)",value,0.46567164179104475
+4,B_ConceptDrift,2024-11-01,F1ByLabel,F1ByLabel(classification_name=default),0,0.6625
+4,B_ConceptDrift,2024-11-01,F1ByLabel,F1ByLabel(classification_name=default),1,0.6884615384615385
+4,B_ConceptDrift,2024-11-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),0,0.5047619047619047
+4,B_ConceptDrift,2024-11-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),1,0.9675675675675676
+4,B_ConceptDrift,2024-11-01,RecallByLabel,RecallByLabel(classification_name=default),0,0.9636363636363636
+4,B_ConceptDrift,2024-11-01,RecallByLabel,RecallByLabel(classification_name=default),1,0.5343283582089552
+5,B_ConceptDrift,2025-02-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",count,0.0
+5,B_ConceptDrift,2025-02-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",share,0.0
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Marital Status,method=K-S p_value,threshold=0.05)",value,1.0
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Application mode,method=K-S p_value,threshold=0.05)",value,0.7326399715177156
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Application order,method=K-S p_value,threshold=0.05)",value,0.6758712328231622
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Course,method=K-S p_value,threshold=0.05)",value,0.7171356612051514
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Daytime/evening attendance,method=Z-test p_value,threshold=0.05)",value,0.6508016525292
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Previous qualification,method=K-S p_value,threshold=0.05)",value,1.0
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Previous qualification (grade),method=K-S p_value,threshold=0.05)",value,0.9996830427730826
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Nacionality,method=K-S p_value,threshold=0.05)",value,0.9999999999934993
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Mother's qualification,method=K-S p_value,threshold=0.05)",value,0.9950786250768026
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Father's qualification,method=K-S p_value,threshold=0.05)",value,0.9983003092910869
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Mother's occupation,method=K-S p_value,threshold=0.05)",value,0.9999997864777941
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Father's occupation,method=K-S p_value,threshold=0.05)",value,0.5818337197334926
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Admission grade,method=K-S p_value,threshold=0.05)",value,0.9664251902306195
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Displaced,method=Z-test p_value,threshold=0.05)",value,0.21501808895376606
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Educational special needs,method=Z-test p_value,threshold=0.05)",value,0.26297655759876326
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Debtor,method=Z-test p_value,threshold=0.05)",value,0.5208402944768813
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Tuition fees up to date,method=Z-test p_value,threshold=0.05)",value,0.22510687772239368
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Gender,method=Z-test p_value,threshold=0.05)",value,0.8840729200730912
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Scholarship holder,method=Z-test p_value,threshold=0.05)",value,0.8715674262268489
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Age at enrollment,method=K-S p_value,threshold=0.05)",value,0.8998191894819907
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=International,method=Z-test p_value,threshold=0.05)",value,0.1706821954485691
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (credited),method=K-S p_value,threshold=0.05)",value,0.9999939627118734
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.9999502591291107
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.9561337374249425
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (approved),method=K-S p_value,threshold=0.05)",value,0.9999516218138546
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (grade),method=K-S p_value,threshold=0.05)",value,0.9556884819023739
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (without evaluations),method=K-S p_value,threshold=0.05)",value,1.0
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (credited),method=K-S p_value,threshold=0.05)",value,0.999070878438654
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.9999598393072793
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.4506167002928476
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (approved),method=K-S p_value,threshold=0.05)",value,0.9827763262614713
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (grade),method=K-S p_value,threshold=0.05)",value,0.6573490297832874
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (without evaluations),method=K-S p_value,threshold=0.05)",value,0.9999999999835857
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Unemployment rate,method=K-S p_value,threshold=0.05)",value,0.35101135397791067
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=Inflation rate,method=K-S p_value,threshold=0.05)",value,0.654159712994212
+5,B_ConceptDrift,2025-02-01,ValueDrift,"ValueDrift(column=GDP,method=K-S p_value,threshold=0.05)",value,0.15383213711066585
+5,B_ConceptDrift,2025-02-01,Accuracy,Accuracy(classification_name=default),value,0.652
+5,B_ConceptDrift,2025-02-01,Precision,"Precision(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.9325842696629213
+5,B_ConceptDrift,2025-02-01,Recall,"Recall(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.5060975609756098
+5,B_ConceptDrift,2025-02-01,F1Score,"F1Score(classification_name=default,conf_matrix=True)",value,0.6561264822134387
+5,B_ConceptDrift,2025-02-01,TPR,"TPR(classification_name=default,pr_table=False)",value,0.5060975609756098
+5,B_ConceptDrift,2025-02-01,TNR,"TNR(classification_name=default,pr_table=False)",value,0.9302325581395349
+5,B_ConceptDrift,2025-02-01,FPR,"FPR(classification_name=default,pr_table=False)",value,0.06976744186046512
+5,B_ConceptDrift,2025-02-01,FNR,"FNR(classification_name=default,pr_table=False)",value,0.49390243902439024
+5,B_ConceptDrift,2025-02-01,F1ByLabel,F1ByLabel(classification_name=default),0,0.6477732793522267
+5,B_ConceptDrift,2025-02-01,F1ByLabel,F1ByLabel(classification_name=default),1,0.6561264822134387
+5,B_ConceptDrift,2025-02-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),0,0.4968944099378882
+5,B_ConceptDrift,2025-02-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),1,0.9325842696629213
+5,B_ConceptDrift,2025-02-01,RecallByLabel,RecallByLabel(classification_name=default),0,0.9302325581395349
+5,B_ConceptDrift,2025-02-01,RecallByLabel,RecallByLabel(classification_name=default),1,0.5060975609756098
+6,B_ConceptDrift,2025-05-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",count,0.0
+6,B_ConceptDrift,2025-05-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",share,0.0
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Marital Status,method=K-S p_value,threshold=0.05)",value,0.9999999999999392
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Application mode,method=K-S p_value,threshold=0.05)",value,0.6752138025792297
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Application order,method=K-S p_value,threshold=0.05)",value,0.4478056586643229
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Course,method=K-S p_value,threshold=0.05)",value,0.48969084181784533
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Daytime/evening attendance,method=Z-test p_value,threshold=0.05)",value,0.4347007933932432
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Previous qualification,method=K-S p_value,threshold=0.05)",value,0.9999364584613466
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Previous qualification (grade),method=K-S p_value,threshold=0.05)",value,0.8275591255516495
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Nacionality,method=K-S p_value,threshold=0.05)",value,0.9999999999934993
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Mother's qualification,method=K-S p_value,threshold=0.05)",value,0.7800913650122063
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Father's qualification,method=K-S p_value,threshold=0.05)",value,0.9994852567043957
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Mother's occupation,method=K-S p_value,threshold=0.05)",value,0.9999997864777941
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Father's occupation,method=K-S p_value,threshold=0.05)",value,0.32843879632317036
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Admission grade,method=K-S p_value,threshold=0.05)",value,0.9833946787771031
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Displaced,method=Z-test p_value,threshold=0.05)",value,0.2706190346452235
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Educational special needs,method=Z-test p_value,threshold=0.05)",value,0.26297655759876326
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Debtor,method=Z-test p_value,threshold=0.05)",value,0.452264603549835
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Tuition fees up to date,method=Z-test p_value,threshold=0.05)",value,0.3150998553732245
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Gender,method=Z-test p_value,threshold=0.05)",value,0.7781016559738847
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Scholarship holder,method=Z-test p_value,threshold=0.05)",value,0.5780294855272365
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Age at enrollment,method=K-S p_value,threshold=0.05)",value,0.8070295917105964
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=International,method=Z-test p_value,threshold=0.05)",value,0.1706821954485691
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (credited),method=K-S p_value,threshold=0.05)",value,0.9991585900867805
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.999591954962083
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.8843313135284437
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (approved),method=K-S p_value,threshold=0.05)",value,0.8207915524293783
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (grade),method=K-S p_value,threshold=0.05)",value,0.4942830769235225
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (without evaluations),method=K-S p_value,threshold=0.05)",value,1.0
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (credited),method=K-S p_value,threshold=0.05)",value,1.0
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.913176918404971
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.35445265240753004
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (approved),method=K-S p_value,threshold=0.05)",value,0.9999992292705924
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (grade),method=K-S p_value,threshold=0.05)",value,0.17873561253414827
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (without evaluations),method=K-S p_value,threshold=0.05)",value,1.0
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Unemployment rate,method=K-S p_value,threshold=0.05)",value,0.6117984253225178
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=Inflation rate,method=K-S p_value,threshold=0.05)",value,0.9658538467755569
+6,B_ConceptDrift,2025-05-01,ValueDrift,"ValueDrift(column=GDP,method=K-S p_value,threshold=0.05)",value,0.8877881255310992
+6,B_ConceptDrift,2025-05-01,Accuracy,Accuracy(classification_name=default),value,0.678
+6,B_ConceptDrift,2025-05-01,Precision,"Precision(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.9581151832460733
+6,B_ConceptDrift,2025-05-01,Recall,"Recall(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.5446428571428571
+6,B_ConceptDrift,2025-05-01,F1Score,"F1Score(classification_name=default,conf_matrix=True)",value,0.6944971537001897
+6,B_ConceptDrift,2025-05-01,TPR,"TPR(classification_name=default,pr_table=False)",value,0.5446428571428571
+6,B_ConceptDrift,2025-05-01,TNR,"TNR(classification_name=default,pr_table=False)",value,0.9512195121951219
+6,B_ConceptDrift,2025-05-01,FPR,"FPR(classification_name=default,pr_table=False)",value,0.04878048780487805
+6,B_ConceptDrift,2025-05-01,FNR,"FNR(classification_name=default,pr_table=False)",value,0.45535714285714285
+6,B_ConceptDrift,2025-05-01,F1ByLabel,F1ByLabel(classification_name=default),0,0.6596194503171248
+6,B_ConceptDrift,2025-05-01,F1ByLabel,F1ByLabel(classification_name=default),1,0.6944971537001897
+6,B_ConceptDrift,2025-05-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),0,0.5048543689320388
+6,B_ConceptDrift,2025-05-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),1,0.9581151832460733
+6,B_ConceptDrift,2025-05-01,RecallByLabel,RecallByLabel(classification_name=default),0,0.9512195121951219
+6,B_ConceptDrift,2025-05-01,RecallByLabel,RecallByLabel(classification_name=default),1,0.5446428571428571
+7,C_BenignDrift,2025-08-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",count,8.0
+7,C_BenignDrift,2025-08-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",share,0.2222222222222222
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Marital Status,method=K-S p_value,threshold=0.05)",value,9.77387240621153e-310
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Application mode,method=K-S p_value,threshold=0.05)",value,4.4e-323
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Application order,method=K-S p_value,threshold=0.05)",value,0.9954618980163085
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Course,method=K-S p_value,threshold=0.05)",value,0.8257759652793077
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Daytime/evening attendance,method=Z-test p_value,threshold=0.05)",value,0.9065516409622103
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Previous qualification,method=K-S p_value,threshold=0.05)",value,0.9999999792131291
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Previous qualification (grade),method=K-S p_value,threshold=0.05)",value,0.9996454232714349
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Nacionality,method=K-S p_value,threshold=0.05)",value,4e-323
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Mother's qualification,method=K-S p_value,threshold=0.05)",value,0.7048416908290174
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Father's qualification,method=K-S p_value,threshold=0.05)",value,0.8253760355747106
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Mother's occupation,method=K-S p_value,threshold=0.05)",value,0.956654586009615
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Father's occupation,method=K-S p_value,threshold=0.05)",value,0.1881341551551776
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Admission grade,method=K-S p_value,threshold=0.05)",value,0.9780092546817375
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Displaced,method=Z-test p_value,threshold=0.05)",value,0.9932654981406
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Educational special needs,method=Z-test p_value,threshold=0.05)",value,0.6428296141725405
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Debtor,method=Z-test p_value,threshold=0.05)",value,0.9748261525770634
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Tuition fees up to date,method=Z-test p_value,threshold=0.05)",value,0.22510687772239368
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Gender,method=K-S p_value,threshold=0.05)",value,5e-324
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Scholarship holder,method=Z-test p_value,threshold=0.05)",value,0.875164758152347
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Age at enrollment,method=K-S p_value,threshold=0.05)",value,0.9430103387227905
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=International,method=K-S p_value,threshold=0.05)",value,4.4e-323
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (credited),method=K-S p_value,threshold=0.05)",value,0.9999999999997314
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.9976515257525709
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (evaluations),method=K-S p_value,threshold=0.05)",value,8.946755671276309e-262
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (approved),method=K-S p_value,threshold=0.05)",value,0.9996525961752426
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (grade),method=K-S p_value,threshold=0.05)",value,0.8779444371922774
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (without evaluations),method=K-S p_value,threshold=0.05)",value,2.5e-323
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (credited),method=K-S p_value,threshold=0.05)",value,0.9999997970197525
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.9999598393072793
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.12959872799383465
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (approved),method=K-S p_value,threshold=0.05)",value,0.9999697612039891
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (grade),method=K-S p_value,threshold=0.05)",value,0.36910926262717725
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (without evaluations),method=K-S p_value,threshold=0.05)",value,0.999957179150377
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Unemployment rate,method=K-S p_value,threshold=0.05)",value,0.39709012773249075
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=Inflation rate,method=K-S p_value,threshold=0.05)",value,1.3801353540146493e-257
+7,C_BenignDrift,2025-08-01,ValueDrift,"ValueDrift(column=GDP,method=K-S p_value,threshold=0.05)",value,0.1313246653203096
+7,C_BenignDrift,2025-08-01,Accuracy,Accuracy(classification_name=default),value,0.914
+7,C_BenignDrift,2025-08-01,Precision,"Precision(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.8972972972972973
+7,C_BenignDrift,2025-08-01,Recall,"Recall(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.8736842105263158
+7,C_BenignDrift,2025-08-01,F1Score,"F1Score(classification_name=default,conf_matrix=True)",value,0.8853333333333333
+7,C_BenignDrift,2025-08-01,TPR,"TPR(classification_name=default,pr_table=False)",value,0.8736842105263158
+7,C_BenignDrift,2025-08-01,TNR,"TNR(classification_name=default,pr_table=False)",value,0.9387096774193548
+7,C_BenignDrift,2025-08-01,FPR,"FPR(classification_name=default,pr_table=False)",value,0.06129032258064516
+7,C_BenignDrift,2025-08-01,FNR,"FNR(classification_name=default,pr_table=False)",value,0.12631578947368421
+7,C_BenignDrift,2025-08-01,F1ByLabel,F1ByLabel(classification_name=default),0,0.9312
+7,C_BenignDrift,2025-08-01,F1ByLabel,F1ByLabel(classification_name=default),1,0.8853333333333333
+7,C_BenignDrift,2025-08-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),0,0.9238095238095239
+7,C_BenignDrift,2025-08-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),1,0.8972972972972973
+7,C_BenignDrift,2025-08-01,RecallByLabel,RecallByLabel(classification_name=default),0,0.9387096774193548
+7,C_BenignDrift,2025-08-01,RecallByLabel,RecallByLabel(classification_name=default),1,0.8736842105263158
+8,C_BenignDrift,2025-11-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",count,8.0
+8,C_BenignDrift,2025-11-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",share,0.2222222222222222
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Marital Status,method=K-S p_value,threshold=0.05)",value,9.77387240621153e-310
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Application mode,method=K-S p_value,threshold=0.05)",value,4.4e-323
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Application order,method=K-S p_value,threshold=0.05)",value,0.8819816476551341
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Course,method=K-S p_value,threshold=0.05)",value,0.7171356612051514
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Daytime/evening attendance,method=Z-test p_value,threshold=0.05)",value,0.31894626950563065
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Previous qualification,method=K-S p_value,threshold=0.05)",value,0.9403456841158818
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Previous qualification (grade),method=K-S p_value,threshold=0.05)",value,0.9150823843048187
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Nacionality,method=K-S p_value,threshold=0.05)",value,4e-323
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Mother's qualification,method=K-S p_value,threshold=0.05)",value,0.979892819502032
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Father's qualification,method=K-S p_value,threshold=0.05)",value,0.999062747663402
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Mother's occupation,method=K-S p_value,threshold=0.05)",value,0.9998690853516851
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Father's occupation,method=K-S p_value,threshold=0.05)",value,0.47150739598589125
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Admission grade,method=K-S p_value,threshold=0.05)",value,0.9250843404277547
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Displaced,method=Z-test p_value,threshold=0.05)",value,0.3354027293617077
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Educational special needs,method=Z-test p_value,threshold=0.05)",value,0.26297655759876326
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Debtor,method=Z-test p_value,threshold=0.05)",value,0.5949225739799615
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Tuition fees up to date,method=Z-test p_value,threshold=0.05)",value,0.18745604957218287
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Gender,method=K-S p_value,threshold=0.05)",value,5e-324
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Scholarship holder,method=Z-test p_value,threshold=0.05)",value,0.9344573189181125
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Age at enrollment,method=K-S p_value,threshold=0.05)",value,0.9962429013246578
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=International,method=K-S p_value,threshold=0.05)",value,4.4e-323
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (credited),method=K-S p_value,threshold=0.05)",value,1.0
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.9100135327231735
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (evaluations),method=K-S p_value,threshold=0.05)",value,1.1893466881166316e-258
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (approved),method=K-S p_value,threshold=0.05)",value,0.9999601305181256
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (grade),method=K-S p_value,threshold=0.05)",value,0.7862720324043645
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (without evaluations),method=K-S p_value,threshold=0.05)",value,2.5e-323
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (credited),method=K-S p_value,threshold=0.05)",value,1.0
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.9457834784793505
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.5199360520807499
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (approved),method=K-S p_value,threshold=0.05)",value,0.9981942571431971
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (grade),method=K-S p_value,threshold=0.05)",value,0.5624181993255422
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (without evaluations),method=K-S p_value,threshold=0.05)",value,0.999999972872182
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Unemployment rate,method=K-S p_value,threshold=0.05)",value,0.6697938616850571
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=Inflation rate,method=K-S p_value,threshold=0.05)",value,1.3801353540146493e-257
+8,C_BenignDrift,2025-11-01,ValueDrift,"ValueDrift(column=GDP,method=K-S p_value,threshold=0.05)",value,0.2401234819953428
+8,C_BenignDrift,2025-11-01,Accuracy,Accuracy(classification_name=default),value,0.92
+8,C_BenignDrift,2025-11-01,Precision,"Precision(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.8947368421052632
+8,C_BenignDrift,2025-11-01,Recall,"Recall(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.8947368421052632
+8,C_BenignDrift,2025-11-01,F1Score,"F1Score(classification_name=default,conf_matrix=True)",value,0.8947368421052632
+8,C_BenignDrift,2025-11-01,TPR,"TPR(classification_name=default,pr_table=False)",value,0.8947368421052632
+8,C_BenignDrift,2025-11-01,TNR,"TNR(classification_name=default,pr_table=False)",value,0.9354838709677419
+8,C_BenignDrift,2025-11-01,FPR,"FPR(classification_name=default,pr_table=False)",value,0.06451612903225806
+8,C_BenignDrift,2025-11-01,FNR,"FNR(classification_name=default,pr_table=False)",value,0.10526315789473684
+8,C_BenignDrift,2025-11-01,F1ByLabel,F1ByLabel(classification_name=default),0,0.9354838709677419
+8,C_BenignDrift,2025-11-01,F1ByLabel,F1ByLabel(classification_name=default),1,0.8947368421052632
+8,C_BenignDrift,2025-11-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),0,0.9354838709677419
+8,C_BenignDrift,2025-11-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),1,0.8947368421052632
+8,C_BenignDrift,2025-11-01,RecallByLabel,RecallByLabel(classification_name=default),0,0.9354838709677419
+8,C_BenignDrift,2025-11-01,RecallByLabel,RecallByLabel(classification_name=default),1,0.8947368421052632
+9,C_BenignDrift,2026-02-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",count,8.0
+9,C_BenignDrift,2026-02-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",share,0.2222222222222222
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Marital Status,method=K-S p_value,threshold=0.05)",value,9.77387240621153e-310
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Application mode,method=K-S p_value,threshold=0.05)",value,4.4e-323
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Application order,method=K-S p_value,threshold=0.05)",value,0.9517403158730818
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Course,method=K-S p_value,threshold=0.05)",value,0.22886114289802853
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Daytime/evening attendance,method=Z-test p_value,threshold=0.05)",value,0.4347007933932432
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Previous qualification,method=K-S p_value,threshold=0.05)",value,0.9977902919378633
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Previous qualification (grade),method=K-S p_value,threshold=0.05)",value,0.9984003687477215
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Nacionality,method=K-S p_value,threshold=0.05)",value,4e-323
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Mother's qualification,method=K-S p_value,threshold=0.05)",value,0.9497666668199775
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Father's qualification,method=K-S p_value,threshold=0.05)",value,0.9998601009994608
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Mother's occupation,method=K-S p_value,threshold=0.05)",value,0.9897762040701171
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Father's occupation,method=K-S p_value,threshold=0.05)",value,0.3726285462437271
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Admission grade,method=K-S p_value,threshold=0.05)",value,0.9672427455976751
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Displaced,method=Z-test p_value,threshold=0.05)",value,0.9512170121643202
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Educational special needs,method=Z-test p_value,threshold=0.05)",value,0.6428296141725405
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Debtor,method=Z-test p_value,threshold=0.05)",value,0.5949225739799615
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Tuition fees up to date,method=Z-test p_value,threshold=0.05)",value,0.424704874273524
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Gender,method=K-S p_value,threshold=0.05)",value,5e-324
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Scholarship holder,method=Z-test p_value,threshold=0.05)",value,0.8124724743393694
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Age at enrollment,method=K-S p_value,threshold=0.05)",value,0.8998191894819907
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=International,method=K-S p_value,threshold=0.05)",value,4.4e-323
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (credited),method=K-S p_value,threshold=0.05)",value,0.9999180824026082
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.999591954962083
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (evaluations),method=K-S p_value,threshold=0.05)",value,3.4462907253903216e-254
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (approved),method=K-S p_value,threshold=0.05)",value,0.9999999999484277
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (grade),method=K-S p_value,threshold=0.05)",value,0.800689492015333
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (without evaluations),method=K-S p_value,threshold=0.05)",value,2.5e-323
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (credited),method=K-S p_value,threshold=0.05)",value,0.9999997970197525
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.9697386510598245
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.4506167002928476
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (approved),method=K-S p_value,threshold=0.05)",value,0.9999996851005934
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (grade),method=K-S p_value,threshold=0.05)",value,0.1859855683463689
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (without evaluations),method=K-S p_value,threshold=0.05)",value,0.9999999829482484
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Unemployment rate,method=K-S p_value,threshold=0.05)",value,0.6117984253225178
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=Inflation rate,method=K-S p_value,threshold=0.05)",value,1.3801353540146493e-257
+9,C_BenignDrift,2026-02-01,ValueDrift,"ValueDrift(column=GDP,method=K-S p_value,threshold=0.05)",value,0.4548508301500763
+9,C_BenignDrift,2026-02-01,Accuracy,Accuracy(classification_name=default),value,0.918
+9,C_BenignDrift,2026-02-01,Precision,"Precision(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.900523560209424
+9,C_BenignDrift,2026-02-01,Recall,"Recall(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.8865979381443299
+9,C_BenignDrift,2026-02-01,F1Score,"F1Score(classification_name=default,conf_matrix=True)",value,0.8935064935064935
+9,C_BenignDrift,2026-02-01,TPR,"TPR(classification_name=default,pr_table=False)",value,0.8865979381443299
+9,C_BenignDrift,2026-02-01,TNR,"TNR(classification_name=default,pr_table=False)",value,0.9379084967320261
+9,C_BenignDrift,2026-02-01,FPR,"FPR(classification_name=default,pr_table=False)",value,0.06209150326797386
+9,C_BenignDrift,2026-02-01,FNR,"FNR(classification_name=default,pr_table=False)",value,0.1134020618556701
+9,C_BenignDrift,2026-02-01,F1ByLabel,F1ByLabel(classification_name=default),0,0.9333333333333333
+9,C_BenignDrift,2026-02-01,F1ByLabel,F1ByLabel(classification_name=default),1,0.8935064935064935
+9,C_BenignDrift,2026-02-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),0,0.9288025889967637
+9,C_BenignDrift,2026-02-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),1,0.900523560209424
+9,C_BenignDrift,2026-02-01,RecallByLabel,RecallByLabel(classification_name=default),0,0.9379084967320261
+9,C_BenignDrift,2026-02-01,RecallByLabel,RecallByLabel(classification_name=default),1,0.8865979381443299
+10,C_BenignDrift,2026-05-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",count,8.0
+10,C_BenignDrift,2026-05-01,DriftedColumnsCount,"DriftedColumnsCount(columns=Marital Status,Application mode,Application order,Course,Daytime/evening attendance,Previous qualification,Previous qualification (grade),Nacionality,Mother's qualification,Father's qualification,Mother's occupation,Father's occupation,Admission grade,Displaced,Educational special needs,Debtor,Tuition fees up to date,Gender,Scholarship holder,Age at enrollment,International,Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),Curricular units 1st sem (evaluations),Curricular units 1st sem (approved),Curricular units 1st sem (grade),Curricular units 1st sem (without evaluations),Curricular units 2nd sem (credited),Curricular units 2nd sem (enrolled),Curricular units 2nd sem (evaluations),Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),Curricular units 2nd sem (without evaluations),Unemployment rate,Inflation rate,GDP,drift_share=0.5)",share,0.2222222222222222
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Marital Status,method=K-S p_value,threshold=0.05)",value,9.77387240621153e-310
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Application mode,method=K-S p_value,threshold=0.05)",value,4.4e-323
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Application order,method=K-S p_value,threshold=0.05)",value,0.99999992543316
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Course,method=K-S p_value,threshold=0.05)",value,0.1703430243612909
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Daytime/evening attendance,method=Z-test p_value,threshold=0.05)",value,0.8181585015805797
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Previous qualification,method=K-S p_value,threshold=0.05)",value,0.9659188199631226
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Previous qualification (grade),method=K-S p_value,threshold=0.05)",value,0.8142870228264716
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Nacionality,method=K-S p_value,threshold=0.05)",value,4e-323
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Mother's qualification,method=K-S p_value,threshold=0.05)",value,0.9497666668199775
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Father's qualification,method=K-S p_value,threshold=0.05)",value,0.9996142155666136
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Mother's occupation,method=K-S p_value,threshold=0.05)",value,0.9990542413500412
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Father's occupation,method=K-S p_value,threshold=0.05)",value,0.9973608211070615
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Admission grade,method=K-S p_value,threshold=0.05)",value,0.43770108110574935
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Displaced,method=Z-test p_value,threshold=0.05)",value,0.6827116173060022
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Educational special needs,method=Z-test p_value,threshold=0.05)",value,0.6428296141725405
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Debtor,method=Z-test p_value,threshold=0.05)",value,0.8834199094076183
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Tuition fees up to date,method=Z-test p_value,threshold=0.05)",value,0.424704874273524
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Gender,method=K-S p_value,threshold=0.05)",value,5e-324
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Scholarship holder,method=Z-test p_value,threshold=0.05)",value,0.632124754826473
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Age at enrollment,method=K-S p_value,threshold=0.05)",value,0.7529570684282851
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=International,method=K-S p_value,threshold=0.05)",value,4.4e-323
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (credited),method=K-S p_value,threshold=0.05)",value,0.9999999999879376
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.9864612228918977
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (evaluations),method=K-S p_value,threshold=0.05)",value,4.930014791540791e-254
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (approved),method=K-S p_value,threshold=0.05)",value,0.8207915524293783
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (grade),method=K-S p_value,threshold=0.05)",value,0.25074479603158945
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Curricular units 1st sem (without evaluations),method=K-S p_value,threshold=0.05)",value,2.5e-323
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (credited),method=K-S p_value,threshold=0.05)",value,0.9999979332530018
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (enrolled),method=K-S p_value,threshold=0.05)",value,0.7722769540857284
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (evaluations),method=K-S p_value,threshold=0.05)",value,0.15187187114382295
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (approved),method=K-S p_value,threshold=0.05)",value,0.8285338624511758
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (grade),method=K-S p_value,threshold=0.05)",value,0.2849810261302496
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Curricular units 2nd sem (without evaluations),method=K-S p_value,threshold=0.05)",value,0.9999999829482484
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Unemployment rate,method=K-S p_value,threshold=0.05)",value,0.30857998671200143
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=Inflation rate,method=K-S p_value,threshold=0.05)",value,1.3801353540146493e-257
+10,C_BenignDrift,2026-05-01,ValueDrift,"ValueDrift(column=GDP,method=K-S p_value,threshold=0.05)",value,0.1793258386389908
+10,C_BenignDrift,2026-05-01,Accuracy,Accuracy(classification_name=default),value,0.908
+10,C_BenignDrift,2026-05-01,Precision,"Precision(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.900497512437811
+10,C_BenignDrift,2026-05-01,Recall,"Recall(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)",value,0.8743961352657005
+10,C_BenignDrift,2026-05-01,F1Score,"F1Score(classification_name=default,conf_matrix=True)",value,0.8872549019607843
+10,C_BenignDrift,2026-05-01,TPR,"TPR(classification_name=default,pr_table=False)",value,0.8743961352657005
+10,C_BenignDrift,2026-05-01,TNR,"TNR(classification_name=default,pr_table=False)",value,0.931740614334471
+10,C_BenignDrift,2026-05-01,FPR,"FPR(classification_name=default,pr_table=False)",value,0.06825938566552901
+10,C_BenignDrift,2026-05-01,FNR,"FNR(classification_name=default,pr_table=False)",value,0.12560386473429952
+10,C_BenignDrift,2026-05-01,F1ByLabel,F1ByLabel(classification_name=default),0,0.9222972972972973
+10,C_BenignDrift,2026-05-01,F1ByLabel,F1ByLabel(classification_name=default),1,0.8872549019607843
+10,C_BenignDrift,2026-05-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),0,0.9130434782608695
+10,C_BenignDrift,2026-05-01,PrecisionByLabel,PrecisionByLabel(classification_name=default),1,0.900497512437811
+10,C_BenignDrift,2026-05-01,RecallByLabel,RecallByLabel(classification_name=default),0,0.931740614334471
+10,C_BenignDrift,2026-05-01,RecallByLabel,RecallByLabel(classification_name=default),1,0.8743961352657005

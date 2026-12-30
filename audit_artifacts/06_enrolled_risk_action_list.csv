@@ -1,0 +1,795 @@
+student_id_anon,dropout_probability,risk_tier,human_review_note
+MHS-0554,0.9991823055980398,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0157,0.9989583015495856,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0391,0.9987406294838439,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0538,0.99795746731015,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0395,0.9974145545313263,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0208,0.9972450587545454,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0485,0.9971017847467528,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0030,0.9968078641031518,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0301,0.9968077818919631,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0598,0.9967363703765875,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0020,0.9967020495638484,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0008,0.996099909763185,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Status pembayaran UKT tertunggak
+MHS-0268,0.996098484118331,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0353,0.9960897071549379,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0044,0.9957026426083269,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0333,0.9951785925512104,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0347,0.995113524933813,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0015,0.9950743340242398,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0510,0.9950689873079106,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0534,0.9950343992547267,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0753,0.9949300154391766,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0265,0.9949164917227039,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0270,0.9948712824119764,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0375,0.9948097444589166,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0168,0.994381368341893,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0312,0.9942833796132524,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0415,0.9938896721427639,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0163,0.9936028910204957,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0699,0.9931202461461357,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0404,0.9931064143576703,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0507,0.9927849596792536,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0498,0.9924316550291037,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0411,0.9923423668086785,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0326,0.9922038293735548,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0300,0.992024698339467,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0171,0.991808004496998,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0308,0.9913910646313787,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0001,0.9912570272636181,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0488,0.9911012693052947,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0646,0.9909923878934385,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0742,0.9907509871367528,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Status pembayaran UKT tertunggak
+MHS-0490,0.9905315328923587,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0647,0.9905062542801671,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0713,0.9904652288844195,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0670,0.9895794740809704,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0776,0.9893416261844457,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0017,0.9886235581870493,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0207,0.9884457074978057,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0689,0.988405548670281,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0772,0.9882019450361088,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0327,0.9879095841981342,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0596,0.9871551051956642,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0428,0.9867122219785612,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0616,0.9864960746487808,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0033,0.9857841825727275,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0332,0.9853514384585278,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0716,0.9852036966814718,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0787,0.9850158817745601,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0482,0.9847798411124549,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0743,0.9846499550287076,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0152,0.9840528125508907,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0458,0.9840471487436298,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0463,0.9840036770012146,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0794,0.9838224469889547,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0444,0.9837897599129162,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0649,0.9837754956091033,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0425,0.9837312481439133,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0078,0.9831171548455034,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0070,0.982960283095735,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0493,0.9828529758487694,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0277,0.982754950377497,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0709,0.9820807036120501,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0750,0.9819298709486433,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0466,0.9818331589414342,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0633,0.9802181213161313,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0416,0.979643125198308,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0533,0.9793814496218172,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0396,0.9787304821385293,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0038,0.9783988640350908,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0170,0.9780782401283068,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0659,0.9779863904724734,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0076,0.9776571643317786,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0059,0.9768959001634,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0318,0.976860167457887,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0641,0.976509351721665,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0779,0.976474291332119,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0707,0.9761475041964933,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0780,0.975917295965722,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0520,0.975892356861724,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0595,0.9743844631227365,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0436,0.9743198263945335,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0293,0.9742019237453545,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0164,0.9740281836602206,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0446,0.9731050650325261,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0572,0.9730002953956876,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0092,0.9701999823495966,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0014,0.9694602677620145,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0439,0.9688444224662108,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0673,0.9686342637418397,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0219,0.9685775627571759,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0135,0.9684836122456288,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0455,0.9673368326514882,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0252,0.9672784555870803,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0792,0.9669978546982836,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0345,0.9658219910128204,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0220,0.9632061287127829,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0056,0.9631267320905782,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0127,0.9628826587598254,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Status pembayaran UKT tertunggak
+MHS-0365,0.9627060459113553,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0711,0.9625146113702576,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0661,0.9623280921204465,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0066,0.9616242841531062,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0601,0.9616007268244697,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0522,0.9610496582577123,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0169,0.9609169366832465,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0115,0.9605672239163336,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0568,0.9603752358224354,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0153,0.9603537422308892,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0383,0.9601896607332236,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0238,0.959965272190884,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0752,0.958896711080694,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0341,0.9581943963709987,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0627,0.9565681431812811,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0684,0.9561272871741298,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0102,0.9560236990163374,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0289,0.955999443487747,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0674,0.9557143051659233,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0631,0.9552264378048577,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0676,0.95518045796099,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0073,0.954585872815436,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0261,0.9542115262984593,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0688,0.9534649838670841,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0441,0.9522984503185677,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0392,0.9494853414492601,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0154,0.949405195950227,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0681,0.9462875147070747,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0600,0.9461204569924213,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0496,0.9458800749485705,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0669,0.9457815158113296,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0119,0.945326911877935,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0648,0.9450700669547935,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0406,0.9446540303867409,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0324,0.9444315960597649,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Status pembayaran UKT tertunggak
+MHS-0122,0.9442618316693074,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0338,0.944097806623766,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0682,0.9435278803448708,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0438,0.9428816922406684,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0378,0.9425411976079131,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0630,0.9416888115930538,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0103,0.9408579498918069,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0433,0.9406472333144293,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0393,0.9404833741798866,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0151,0.9397600863331904,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0403,0.9393966438464076,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0656,0.9389531582164802,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0322,0.9389159433322964,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0297,0.938547798415536,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0215,0.938320550372972,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0605,0.9366342186871455,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0635,0.9362012375572258,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0445,0.9339814479029711,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0454,0.933922587913815,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0099,0.9333654820958375,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0097,0.9325667703590614,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0305,0.9318230391850393,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0389,0.9316759075181987,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0161,0.9315243375804537,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0246,0.9309673166418586,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0386,0.9306353240199723,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0262,0.9298198673982,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0502,0.9286205745436323,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0576,0.9276679293800035,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0523,0.9267126212955966,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0101,0.9260863935749918,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0693,0.9257650824404382,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0089,0.9248207789977093,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0619,0.9247617280366603,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0349,0.924121198133117,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0098,0.9229950174023385,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0095,0.9175275632871207,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0487,0.9171947644996489,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0514,0.9161301745447948,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0652,0.9150577911341072,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0469,0.913362776489893,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0599,0.9127067029838135,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0427,0.9110304335377453,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0426,0.9101234871383216,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0242,0.9098067591829399,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0342,0.9091556121116798,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0093,0.9086433428928888,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0775,0.9075074167368865,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0037,0.9033234041312947,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0079,0.9028371392055476,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0187,0.9023479962881682,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0144,0.898207353726195,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0175,0.8958253832983268,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0757,0.8922612811283097,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0624,0.8919706553510337,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0448,0.8911188576795559,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0413,0.8867086996694988,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0071,0.8775806406995681,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0768,0.8735804080400573,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0331,0.870352563812646,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0703,0.8681428920873947,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0145,0.8620273098876486,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0603,0.8618698351555932,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0358,0.8608223012282185,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0774,0.8590165048083205,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0372,0.8556758888084872,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0771,0.8554135108614981,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0758,0.8543385654877427,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0452,0.8541144065981636,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0009,0.8530401300284242,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0282,0.8485802155491249,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0579,0.8479831023114747,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0419,0.8479183669398643,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0264,0.8479141111818689,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0401,0.847440989190043,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0640,0.8462485270604346,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0160,0.8450328999848806,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0620,0.8441394762083726,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0183,0.8437550519914336,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0763,0.843246171873794,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0094,0.8431629970363068,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0748,0.8358199785930404,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0032,0.8341408336148228,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0337,0.8309421702303114,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0400,0.830909759023732,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0299,0.8308830189337584,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0179,0.8307548906272185,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0074,0.8300857025390529,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0387,0.8288036475300353,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0443,0.8272913166531092,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0018,0.8247762227246398,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0628,0.8241600732638401,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0118,0.8229932515929194,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0597,0.8207009076218943,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0399,0.8200809191141651,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0367,0.8183104583754159,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0492,0.8167153483333158,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0700,0.815851652294776,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0580,0.8155934830712824,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0655,0.8129577622007043,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0295,0.8118213172335143,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0634,0.8098635373145424,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0432,0.8081269728679714,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0090,0.8045199501144856,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0316,0.803183663350292,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0552,0.8027609035660389,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0494,0.8003068034012529,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0501,0.7968068607092778,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0723,0.7954867900876256,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0484,0.7933285817724203,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0292,0.7908759026313208,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0701,0.7891431214069706,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0011,0.7883228268053337,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0156,0.7876422439485576,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0459,0.7867166699138145,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0126,0.786233048724916,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0608,0.7857564019780189,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0385,0.7857097393301568,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0231,0.7831444397084283,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0068,0.7816173436561854,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0423,0.7783421747334931,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0672,0.7779051176333435,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0465,0.7763614701314266,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0769,0.7711649429621426,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0276,0.7674433143878497,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0705,0.7669005088803299,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0085,0.7661888494153583,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0360,0.7639331581142861,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0421,0.7615603364960187,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0315,0.7613260812853262,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0054,0.760467778540688,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0346,0.7510348250115929,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0086,0.7474880555897512,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0384,0.7359515858928067,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0479,0.7331544899093142,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0457,0.7275117360986256,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0235,0.7262870796079862,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0221,0.7246100233982875,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0434,0.7239398029015445,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0294,0.7230565629186717,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0535,0.722807022189829,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0782,0.722799065968394,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0143,0.7192615349736823,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0715,0.7153174149241434,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0178,0.715138023892467,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0461,0.7121464170863917,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0575,0.7053157783411538,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0311,0.7048037166571748,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0548,0.7025291488909639,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0486,0.7022902291017976,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0149,0.7022740747424663,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0206,0.700597053967037,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0225,0.6981771853743903,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0184,0.6963022255357928,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0334,0.6947402060826824,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0368,0.6942228528484091,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0263,0.6908024275353045,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0173,0.6895524449132635,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0107,0.6875794114182708,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0790,0.6871785036102143,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0344,0.6866507899665387,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0158,0.6859220628054938,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0055,0.6838365976910262,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0560,0.6811054525797009,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0744,0.6785105607309275,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0335,0.6759125749555793,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0121,0.674682717063697,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0585,0.6724140255736465,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0147,0.6657394976321889,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0131,0.6585715247363684,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0120,0.6569975380901053,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0116,0.6524609089069874,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0012,0.6514035749659058,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0274,0.6496409624456209,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0381,0.6463249911644146,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0767,0.6460936817676938,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0013,0.641775431314748,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0462,0.6403685165047921,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0195,0.6377033818501053,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0034,0.6349423072681292,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0350,0.6340369946229979,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0761,0.6339159390558169,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0361,0.6308804871573916,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0193,0.6270967529885677,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0198,0.6258320299885944,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0625,0.6241077573893189,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0359,0.6223343015387623,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0051,0.6214330846734777,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0321,0.6197222928480242,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0503,0.6146259654561599,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0751,0.6108519278602577,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0784,0.602571462434365,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0114,0.6006579678899641,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0409,0.5972656013318572,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0499,0.5952301551691042,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0021,0.5883921580842657,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0004,0.5872318972059909,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0023,0.5848167451385883,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0369,0.5816497604652243,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0290,0.5784352699825035,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0662,0.5776230779409453,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0027,0.5762492669200747,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0589,0.5665305783284538,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0251,0.5659092525013469,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0450,0.560993205578843,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0537,0.560016312786119,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0330,0.5546457474616218,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0024,0.5490323217332578,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0571,0.5456203097750151,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0456,0.544858476389906,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0196,0.5352193516206235,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0124,0.5276180418846645,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0483,0.525944107544102,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0259,0.525353425985007,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0754,0.5228890291376738,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0509,0.5219595183737042,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0654,0.5216158195272019,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0653,0.5205692549708442,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0216,0.5200845108809534,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0540,0.5193500532490946,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0643,0.5143145320520207,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0727,0.5075251136339748,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0357,0.5069314756806962,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0516,0.5000791590985397,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0222,0.4974139693457216,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0698,0.49721673047345133,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0418,0.4954139598775053,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0083,0.49335621949719005,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0762,0.4918465761686575,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0692,0.49098358882808096,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0039,0.4897044627259307,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0607,0.4881306126467992,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0134,0.48759732580731563,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0660,0.4875289453285045,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0031,0.482680023917518,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0352,0.48127309928226436,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0610,0.47862692855470623,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0319,0.47511144024099106,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0049,0.47462117125598635,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0570,0.4739836536392414,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0132,0.47365192765808234,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0104,0.4701111667538174,Tinggi (Prioritas Konseling),SKS lulus sem 1 rendah
+MHS-0363,0.46524329867450576,Tinggi (Prioritas Konseling),SKS lulus sem 2 rendah
+MHS-0531,0.46509862959490694,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0578,0.4612289409054826,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0577,0.45957869842122423,Tinggi (Prioritas Konseling),Tercatat memiliki tunggakan (Debtor)
+MHS-0565,0.45866901117320236,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0325,0.45754814681106365,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0279,0.4560410391886931,Tinggi (Prioritas Konseling),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0309,0.4557596638088296,Tinggi (Prioritas Konseling),Status pembayaran UKT tertunggak
+MHS-0227,0.44742954964479387,Sedang (Pemantauan Rutin),Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0777,0.4385503027647346,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah; Tercatat memiliki tunggakan (Debtor)
+MHS-0435,0.43590393124431104,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0223,0.4356807301031125,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0678,0.43496810629175187,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0082,0.43489875564493674,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0574,0.4346535175168294,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0260,0.42802449660156394,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0307,0.42536654703202925,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0613,0.425267943139467,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0504,0.42420678356375097,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0303,0.42325842068981295,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0740,0.42304647695617525,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0007,0.4217181601226573,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0505,0.4204694224836248,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0519,0.41162203098210554,Sedang (Pemantauan Rutin),Status pembayaran UKT tertunggak; Tercatat memiliki tunggakan (Debtor)
+MHS-0362,0.4015203333322849,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0108,0.40014656617251787,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0306,0.39874767712716486,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0708,0.3919603096139918,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0191,0.3859122651145814,Sedang (Pemantauan Rutin),SKS lulus sem 2 rendah
+MHS-0429,0.3846183911401248,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0447,0.3829396899565213,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0374,0.38284687290420927,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0390,0.38241335973523205,Sedang (Pemantauan Rutin),SKS lulus sem 2 rendah
+MHS-0060,0.3796732785994149,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah
+MHS-0236,0.37926475869741555,Sedang (Pemantauan Rutin),SKS lulus sem 2 rendah
+MHS-0414,0.36910790673110205,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0476,0.36877742378842665,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0430,0.368317691840185,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah
+MHS-0380,0.36692053932863977,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah
+MHS-0139,0.36423692765824733,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0026,0.3622408274040481,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah
+MHS-0239,0.3609370079912167,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah
+MHS-0340,0.35975352342607836,Sedang (Pemantauan Rutin),Tercatat memiliki tunggakan (Debtor)
+MHS-0550,0.35892596277198247,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0226,0.35593617864751814,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0233,0.35199309937035916,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0035,0.35021135720405366,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah
+MHS-0746,0.3484877111431957,Sedang (Pemantauan Rutin),Status pembayaran UKT tertunggak
+MHS-0679,0.3482666366099541,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0142,0.3434177102146086,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0730,0.34341463363646996,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0061,0.33736377244193244,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0475,0.3354788993783051,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0658,0.33497267437864964,Sedang (Pemantauan Rutin),Status pembayaran UKT tertunggak
+MHS-0512,0.33278803293385295,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0250,0.33271005088566835,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0189,0.332547721720452,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0756,0.33176588333175827,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0377,0.32755270681358883,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0339,0.3236396588003059,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0685,0.32298463888386164,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0234,0.322026765407718,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0052,0.32092109738902125,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0133,0.31892010936674736,Sedang (Pemantauan Rutin),Tercatat memiliki tunggakan (Debtor)
+MHS-0690,0.31805153140938985,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0329,0.316818874960962,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0500,0.315985555319529,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0314,0.3140433091347245,Sedang (Pemantauan Rutin),SKS lulus sem 1 rendah
+MHS-0255,0.31212824230461567,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0567,0.31164349196056285,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0248,0.3100457779460206,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0402,0.3059129000856457,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0755,0.2993747563757938,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0167,0.29685424255670523,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0257,0.2954522955733421,Sedang (Pemantauan Rutin),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0644,0.29142134539052933,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0467,0.29080267852023484,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0247,0.2891246071151067,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0110,0.28606430409487976,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0283,0.2842944898772815,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0749,0.28210358759855264,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0712,0.2820158048583219,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0182,0.28058653889316076,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0617,0.2804663222437066,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0561,0.27315389932091677,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0320,0.2710454515405139,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0278,0.2673355564623927,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0562,0.2672298333341688,Rendah (Normal),SKS lulus sem 2 rendah
+MHS-0128,0.264988351686739,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0491,0.2647210806979698,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0302,0.26461177015566595,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0592,0.2627304576830932,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0615,0.26165818034343324,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0667,0.25870135853133835,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0343,0.2570672804249173,Rendah (Normal),Status pembayaran UKT tertunggak
+MHS-0267,0.2554187912081491,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0162,0.25509966244357996,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0541,0.2541356803898801,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0719,0.2501397498768852,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0651,0.248880964284916,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0112,0.24647644897807716,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0639,0.2453751900645374,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0398,0.2416837135460601,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0638,0.24164728937720417,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0626,0.23783081585198043,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0528,0.23608284227539625,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0686,0.2355463058794399,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0526,0.2334040043466108,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0323,0.22991290068025597,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0057,0.22839780241139462,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0663,0.22681032411002472,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0637,0.22567231034890559,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0704,0.22098986991206485,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0734,0.22070803217702054,Rendah (Normal),Status pembayaran UKT tertunggak
+MHS-0201,0.21888708722813938,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0388,0.21880974865831496,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0019,0.2177878798560554,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0354,0.21585201165928833,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0424,0.21506539389697957,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0113,0.21382848230308846,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0405,0.21327693209307344,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0190,0.20593107101823643,Rendah (Normal),SKS lulus sem 2 rendah
+MHS-0366,0.2051903797969949,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0524,0.20459146124873934,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0765,0.20231296710666707,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0553,0.202065675923727,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0249,0.20136700740200061,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0786,0.19990665334456906,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0728,0.1990915764405612,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0042,0.19537275208616103,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0069,0.19536585382512223,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0722,0.19466574182024804,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0210,0.19454082768563571,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0253,0.19280871997928212,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0668,0.19216927866503106,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0202,0.1918820343034397,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0564,0.1917427611228491,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0063,0.19117268512409044,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0217,0.19072216230752057,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0551,0.18925641698285936,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0778,0.188575276798205,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0336,0.18711716794265582,Rendah (Normal),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0129,0.18709103131105723,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0525,0.18559031092773368,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0582,0.18290247699061501,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0733,0.18195938926645835,Rendah (Normal),SKS lulus sem 2 rendah
+MHS-0351,0.1817667283113853,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0793,0.17837737093048447,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0091,0.1780884631915414,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0212,0.17600248311160988,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0783,0.1727611801782203,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0460,0.1725111950022714,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0003,0.1717767503857614,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0407,0.1714492960837315,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0545,0.1706544743509879,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0677,0.17050387741919332,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0464,0.17000961186052044,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0702,0.1682999541591577,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0706,0.1676850754646315,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0542,0.1667427659027721,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0188,0.16218148920555378,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0273,0.16212976962049802,Rendah (Normal),SKS lulus sem 1 rendah; SKS lulus sem 2 rendah
+MHS-0614,0.1614844847273107,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0506,0.16105435252148195,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0371,0.16015535700498168,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0420,0.15979370758634717,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0680,0.15774462757603497,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0065,0.15725123673582533,Rendah (Normal),Status pembayaran UKT tertunggak
+MHS-0272,0.15564549784523773,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0675,0.155465752974327,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0584,0.15474022456490868,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0489,0.15460247919619347,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0291,0.15200307726882592,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0726,0.15191819713093815,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0281,0.15142109003487553,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0373,0.15048239511468225,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0547,0.15023468063489098,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0317,0.1486026846388026,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0474,0.14822922094074353,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0176,0.1468944736968992,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0204,0.14628092711277613,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0181,0.1460747427880183,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0209,0.1449199372658213,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0197,0.14293077995721684,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0518,0.1415337083936624,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0546,0.14066279496148815,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0258,0.13947062338077917,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0666,0.13926385117548776,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0611,0.1386539258374214,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0313,0.13833524398640193,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0348,0.13762846791033898,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0732,0.1371402807876118,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0480,0.13655153279319798,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0256,0.13523801374557518,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0612,0.13398595923886633,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0243,0.12793292410027576,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0481,0.12741231313080245,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0203,0.12514687637553087,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0355,0.12400002630300838,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0002,0.11937906686059865,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0683,0.11892526139361945,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0559,0.11833893137847563,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0530,0.11642974250717975,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0788,0.11601397474523302,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0364,0.11553798947721515,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0714,0.11345994452703809,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0159,0.11339447647560941,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0555,0.11302572213919523,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0717,0.1117450993253142,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0770,0.11101997382985461,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0664,0.11094321427196976,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0417,0.1107070597262391,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0298,0.109801119956042,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0544,0.1075035924915223,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0556,0.1074872400618376,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0687,0.10703621325207832,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0586,0.10622474303138184,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0691,0.10610070018465746,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0739,0.10502837280105638,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0665,0.10466439657397002,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0422,0.1040206562625038,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0100,0.10311357856791371,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0791,0.10288253248563282,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0622,0.10279646753283955,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0230,0.10235831476977385,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0275,0.10217426766149451,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0058,0.10171188271303301,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0105,0.10135636658906938,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0022,0.10100994300048481,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0789,0.1008217638299776,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0123,0.09966058875981891,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0602,0.09935733988428153,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0096,0.09909077963494373,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0237,0.09842759684244576,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0077,0.09721217828049651,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0566,0.09628055719491128,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0521,0.09534601004949997,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0470,0.09531134133829672,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0138,0.09371709721641788,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0040,0.09329298403885929,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0710,0.09236904814637803,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0125,0.0921184189639599,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0048,0.09211115221742773,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0773,0.09099203859690091,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0529,0.09094060804287266,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0109,0.0908184118329785,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0254,0.09005937538467755,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0180,0.08978637596221245,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0442,0.08916658879102,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0244,0.08856205656335105,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0211,0.08838784253290705,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0199,0.0882115491805017,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0632,0.08772263100006385,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0304,0.08734616420945353,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0214,0.08734325186232236,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0081,0.08697919911682545,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0185,0.08684862274217467,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0172,0.08540037657490888,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0468,0.08483736237471745,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0016,0.08481323050277731,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0310,0.08252433435570802,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0583,0.08247077002059526,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0593,0.08021787770765332,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0557,0.07992582227559662,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0165,0.07884176679221276,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0472,0.07840281123623792,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0053,0.07713945704685661,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0041,0.07614565042295084,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0563,0.07466162855117484,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0760,0.07403705368003723,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0440,0.074000005683978,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0379,0.07385557287827178,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0394,0.07297412397179585,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0581,0.0727451387673875,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0731,0.0725445443944242,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0695,0.07230883878967644,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0720,0.07089750500138672,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0224,0.06953090310089768,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0005,0.06840979302531974,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0088,0.06830611506010834,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0232,0.06748232402925923,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0062,0.06425495206043849,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0623,0.06411737200713345,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0657,0.06396977382059006,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0594,0.06165092946380864,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0141,0.06164821955798927,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0451,0.061367415283923823,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0735,0.06100264841439803,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0106,0.06088398103935994,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0064,0.060814930491148785,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0587,0.06013093230603221,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0229,0.05926713620303482,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0741,0.056888517889733196,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0194,0.05623560763787356,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0241,0.055895631311731975,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0245,0.05587794151455486,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0738,0.05481330060431134,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0376,0.054751682406220976,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0543,0.053853144692436676,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0573,0.05375483723982897,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0539,0.05355476338865215,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0410,0.053391724987611404,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0449,0.052531776253261046,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0636,0.05211088780377066,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0671,0.05103701376238565,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0072,0.05100415910348041,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0285,0.050941687014497895,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0721,0.050719498856625134,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0781,0.050294765976476606,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0558,0.049682355740590566,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0382,0.04863900270309681,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0725,0.04849041504679318,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0284,0.047947806935718845,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0029,0.047893246383601006,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0642,0.04775565528713026,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0697,0.04758584111184567,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0036,0.047526915801232555,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0192,0.047014734829813956,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0604,0.04612938380282337,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0288,0.04497179213665677,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0174,0.04491362241628554,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0766,0.044508904905054256,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0511,0.04444830583317264,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0269,0.04404947012624729,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0737,0.043922635371434295,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0618,0.04346879985727285,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0370,0.042419080760888545,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0296,0.041212115395643685,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0186,0.04078562732135447,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0759,0.03998590557770626,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0136,0.039342695146927,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0150,0.039131579239320674,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0527,0.037801749200452074,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0146,0.03693954145409835,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0137,0.0368469864497233,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0213,0.03684283018800521,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0087,0.03663347048561161,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0590,0.03564075637284399,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0412,0.035065671032216965,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0473,0.03493794603056698,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0043,0.03457609107746292,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0650,0.03426002043779575,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0471,0.033597895857820075,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0549,0.033409850023471806,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0645,0.03326676743864015,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0508,0.03316648604512269,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0569,0.032979240185557555,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0517,0.03287852412216797,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0747,0.032852835838707496,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0431,0.03282323883823703,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0287,0.032248630640101146,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0166,0.031446044858182365,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0266,0.03127827799855864,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0006,0.03032244852239583,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0609,0.030188405691244945,Rendah (Normal),SKS lulus sem 1 rendah
+MHS-0785,0.030129547454567335,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0205,0.029630197751195107,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0130,0.028952095086715805,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0148,0.028948510694734225,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0729,0.028103103686759917,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0028,0.027850481214630043,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0155,0.027761976023380475,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0271,0.026878454377652804,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0497,0.02682365398657499,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0111,0.026247308219678446,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0075,0.025051793932262336,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0050,0.024666246181736788,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0010,0.02445234943745643,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0536,0.023513148057295936,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0397,0.023057606606897412,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0621,0.022292349110461733,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0513,0.022234912128515152,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0328,0.022129312572357895,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0606,0.021350134565501753,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0532,0.021119060365133415,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0718,0.020992425157470407,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0694,0.020332130533374747,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0080,0.019693380483134258,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0067,0.019550125293731097,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0240,0.01947411538005143,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0515,0.019207616793876763,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0356,0.01874793294251198,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0495,0.018422068396826724,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0046,0.018260202854834314,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0478,0.017710846383577797,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0453,0.01749945665058331,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0724,0.01735002739922535,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0280,0.016438378119893172,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0764,0.01631134969510267,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0218,0.014712789168174126,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0117,0.01420089180260667,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0084,0.014056329054120938,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0736,0.013946720630495523,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0286,0.012730807191730623,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0629,0.011688613279682339,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0047,0.011429056152966084,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0200,0.011099213681272554,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0745,0.010048246347768729,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0696,0.009460118708008615,Rendah (Normal),Tercatat memiliki tunggakan (Debtor)
+MHS-0591,0.008889530318637194,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0228,0.008678802118006526,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0477,0.007163821875337943,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0177,0.00690474902032818,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0588,0.006581467278759145,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0437,0.006571067944408175,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0025,0.005316409010357456,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0408,0.0047194793739992425,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0140,0.0023626714070693012,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)
+MHS-0045,0.0017735123117743282,Rendah (Normal),Kombinasi multi-faktor (tinjau profil lengkap)

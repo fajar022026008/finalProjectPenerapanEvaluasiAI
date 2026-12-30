@@ -1,0 +1,9 @@
+model,attribute,DPD_selection_gap,DIR_four_fifths_ref,EOD_recall_gap,FPR_gap
+HGB_All,Gender,0.2633,0.5045,0.0813,0.045
+HGB_All,Scholarship_holder,0.3146,0.2941,0.1055,0.0332
+HGB_All,Debtor,0.5154,0.3753,0.1454,0.0317
+HGB_All,Age_Group,0.3396,0.432,0.0372,0.0152
+HGB_NoSensitive,Gender,0.2478,0.5237,0.0542,0.0468
+HGB_NoSensitive,Scholarship_holder,0.3054,0.309,0.0899,0.0338
+HGB_NoSensitive,Debtor,0.4467,0.4142,0.0848,0.0491
+HGB_NoSensitive,Age_Group,0.352,0.4164,0.0899,0.0029

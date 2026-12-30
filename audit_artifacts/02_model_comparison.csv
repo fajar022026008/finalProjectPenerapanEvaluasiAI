@@ -1,0 +1,4 @@
+model,n_features,threshold,accuracy,precision_dropout,recall_dropout,f1_dropout,roc_auc,fpr,tp,fp,fn,tn
+HGB_All,36,0.5,0.9229,0.9318,0.8662,0.8978,0.9655,0.0407,246,18,38,424
+LogReg_All,36,0.5,0.9284,0.9328,0.8803,0.9058,0.9711,0.0407,250,18,34,424
+HGB_NoSensitive,32,0.5,0.9146,0.9336,0.8415,0.8852,0.9596,0.0385,239,17,45,425
