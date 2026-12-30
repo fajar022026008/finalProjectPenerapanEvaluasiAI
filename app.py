@@ -157,7 +157,12 @@ COLS_MAP = {
 with st.sidebar:
     st.header("Ringkasan Sistem")
     st.metric("Model Aktif", meta.get("model_name", "HGB_All"))
-    st.metric("Threshold Risiko Tinggi", f"{CHOSEN_THR:.2f}")
+    # Ganti st.metric Threshold menjadi slider interaktif:
+    CHOSEN_THR = st.slider(
+        "Threshold Risiko Tinggi (Simulasi Live)",
+        min_value=0.10, max_value=0.90,
+        value=float(meta["chosen_threshold"]), step=0.05
+    )
     if TEST_METRICS:
         st.metric("Test Recall (Dropout)", f"{TEST_METRICS.get('recall_dropout', 0):.1%}")
         st.metric("Test ROC-AUC", f"{TEST_METRICS.get('roc_auc', 0):.3f}")
