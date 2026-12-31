@@ -370,7 +370,7 @@ with tab3:
 
             thr_df = load_csv_if_exists("02_threshold_tradeoff_ref.csv")
             if thr_df is not None:
-                st.markdown("#### Kalibrasi Threshold pada Held-out Reference (Target Recall ≥ 0.85 → Terpilih 0.45)")
+                st.markdown("#### Kalibrasi Threshold HGB_All pada Held-out Reference (Target Recall ≥ 0.85 → Terpilih 0.45)")
                 st.dataframe(thr_df, use_container_width=True)
 
         col_img, col_rob = st.columns([1.2, 1])
