@@ -368,6 +368,11 @@ with tab3:
             st.markdown("#### Perbandingan 3 Kandidat Model (Held-out Test, threshold=0.50)")
             st.dataframe(comp_df, use_container_width=True)
 
+            thr_df = load_csv_if_exists("02_threshold_tradeoff_ref.csv")
+            if thr_df is not None:
+                st.markdown("#### Kalibrasi Threshold pada Held-out Reference (Target Recall ≥ 0.85 → Terpilih 0.45)")
+                st.dataframe(thr_df, use_container_width=True)
+
         col_img, col_rob = st.columns([1.2, 1])
         with col_img:
             img_fi = os.path.join(ARTIFACTS_DIR, "02_feature_importance.png")
